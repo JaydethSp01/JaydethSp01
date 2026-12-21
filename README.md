@@ -14,7 +14,7 @@
 
 Desarrollador Full-Stack con más de 2 años construyendo aplicaciones de punta a punta y manteniendo plataformas en producción.
 
-- **Ahora:** Desarrollador Backend en Coally, en una plataforma de empleabilidad usada por más de 5 universidades.
+- **Ahora:** Desarrollador Backend en Coally, en una plataforma de empleabilidad usada por más de 35 universidades.
 - **Antes:** prácticas en Next Talent Solutions (LMS y módulos HRM con Frappe y React) y en Efecty (SQL Server, C# .NET y QA).
 - **Formación:** Ingeniería de Software en Uniempresarial, grado en 2027. Técnico en Programación de Software del SENA.
 - **Me interesa:** backend, arquitectura de APIs e integración de IA en productos reales.
